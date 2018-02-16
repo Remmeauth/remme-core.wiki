@@ -92,5 +92,6 @@ Software:
 
 Hardware:
 
-* CPU 4 to 8 virtual cores
-* 16 GB RAM
+* CPU 2 virtual cores
+* 1 GB RAM
+* 1 GB hard drive
